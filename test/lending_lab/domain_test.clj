@@ -21,7 +21,6 @@
   (testing "a drawn balance moves CLTV"
     (is (== 78 (:cltv (ratios/all-ratios (assoc heloc-app :heloc-drawn 4000000)))))
     )
-
   )
 
 (deftest schedule-test
