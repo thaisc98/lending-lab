@@ -11,3 +11,12 @@ pom.xml.asc
 /.prepl-port
 .hgignore
 .hg/
+
+.idea/
+*.iml
+out/
+
+.DS_Store
+
+.env
+*.env.local
